@@ -1,0 +1,12 @@
+name: week08
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pandas
+  - matplotlib
+  - sqlalchemy
+  - ipykernel
+  - pip:
+      - psycopg[binary]
